@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Packages — Insaaf Auto</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="package.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- =============================================
+     NAVBAR
+============================================= -->
+<nav class="navbar navbar-expand-lg fixed-top site-navbar">
+  <div class="container">
+    <a class="navbar-brand site-logo" href="index.html">
+      <div class="logo-icon">
+        <svg width="38" height="38" viewBox="0 0 38 38" fill="none">
+          <path d="M19 3 L34 9 V20 C34 29 19 35 19 35 C19 35 4 29 4 20 V9 Z" fill="#111" stroke="#3ddc4b" stroke-width="1.5"/>
+          <path d="M15 20 C15 20 14 13 18 11 C18 11 17 14 19 15 L21 13 C23 15 23 18 21 20 L23 25 L21 26 L19 21 L17 26 L15 25 Z" fill="#3ddc4b"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">INSAAF AUTO</span>
+        <span class="logo-tagline">CARE · QUALITY · TRUST</span>
+      </div>
+    </a>
+
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="toggler-bar"></span>
+      <span class="toggler-bar"></span>
+      <span class="toggler-bar"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto gap-lg-1">
+        <li class="nav-item"><a class="nav-link site-nav-link" href="index.html">HOME</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link site-nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">SERVICES</a>
+          <ul class="dropdown-menu site-dropdown">
+            <li><a class="dropdown-item" href="services.html">All Services</a></li>
+            <li><a class="dropdown-item" href="#">Engine Service</a></li>
+            <li><a class="dropdown-item" href="#">Brake Service</a></li>
+            <li><a class="dropdown-item" href="#">Chain Service</a></li>
+            <li><a class="dropdown-item" href="#">Electrical Service</a></li>
+            <li><a class="dropdown-item" href="#">Full Bike Checkup</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link site-nav-link active" href="packages.html">PACKAGES</a></li>
+        <li class="nav-item"><a class="nav-link site-nav-link" href="#">ABOUT US</a></li>
+        <li class="nav-item"><a class="nav-link site-nav-link" href="#">CONTACT US</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+        <a href="#" class="btn btn-login">LOG IN</a>
+        <a href="#" class="btn btn-book">BOOK SERVICE</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<!-- =============================================
+     HERO
+============================================= -->
+<section class="pkg-hero">
+  <div class="pkg-hero__bg" style="background-image: url('images/hero-bg-1.jpg');"></div>
+
+  <div class="container">
+    <div class="row align-items-center" style="min-height: calc(100vh - 68px);">
+
+      <!-- Left -->
+      <div class="col-lg-5 col-md-6 pkg-hero__content">
+        <span class="section-label">SERVICE PACKAGES</span>
+        <h1 class="pkg-hero__heading">
+          <span class="text-accent">COMPLETE CARE</span><br>
+          FOR YOUR BIKE
+        </h1>
+        <p class="pkg-hero__sub">
+          Our service packages are designed to keep your bike running smooth, safe and reliable. Choose the perfect package that suits your needs.
+        </p>
+
+        <!-- 4 mini stats -->
+        <div class="pkg-mini-stats">
+
+          <div class="pkg-mini-stat">
+            <div class="pkg-mini-stat__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <div class="pkg-mini-stat__value">15K+</div>
+              <div class="pkg-mini-stat__label">Bikes Serviced</div>
+            </div>
+          </div>
+
+          <div class="pkg-mini-stat">
+            <div class="pkg-mini-stat__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <div>
+              <div class="pkg-mini-stat__value">100%</div>
+              <div class="pkg-mini-stat__label">Genuine Parts</div>
+            </div>
+          </div>
+
+          <div class="pkg-mini-stat">
+            <div class="pkg-mini-stat__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <div>
+              <div class="pkg-mini-stat__value">25+</div>
+              <div class="pkg-mini-stat__label">Expert Engineers</div>
+            </div>
+          </div>
+
+          <div class="pkg-mini-stat">
+            <div class="pkg-mini-stat__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div>
+              <div class="pkg-mini-stat__value">100%</div>
+              <div class="pkg-mini-stat__label">Satisfaction</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right: Bike image -->
+      <div class="col-lg-7 col-md-6 pkg-hero__img-col d-none d-md-flex">
+        <img src="images/hero-bike.png" alt="Sport Bike" class="pkg-hero__bike"
+             onerror="this.style.display='none'">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =============================================
+     PACKAGE CARDS
+============================================= -->
+<section class="pkg-cards-section py-5">
+  <div class="container">
+
+    <!-- Header row -->
+    <div class="row align-items-center mb-5">
+      <div class="col">
+        <span class="section-label">OUR PACKAGES</span>
+        <h2 class="section-title">CHOOSE THE BEST FOR YOUR BIKE</h2>
+      </div>
+      <div class="col-auto">
+        <a href="services.html" class="btn btn-view-all">
+          VIEW ALL SERVICES
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- 3 Cards -->
+    <div class="row g-4">
+
+      <!-- BASIC -->
+      <div class="col-lg-4 col-md-6">
+        <div class="pkgc">
+          <!-- name + bike image on same row -->
+          <div class="pkgc__head">
+            <div class="pkgc__head-text">
+              <h5 class="pkgc__name">BASIC PACKAGE</h5>
+              <p class="pkgc__sub">Essential Care</p>
+              <div class="pkgc__price">৳1,499</div>
+            </div>
+            <div class="pkgc__head-img">
+              <img src="images/pkg-basic.jpg" alt="Basic" onerror="this.style.display='none'">
+            </div>
+          </div>
+
+          <p class="pkgc__desc">Perfect for regular maintenance and keeping your bike in good condition.</p>
+
+          <ul class="pkgc__features">
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Engine Oil Change</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Chain Cleaning</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Brake Check</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Basic Wash</li>
+          </ul>
+
+          <div class="pkgc__meta">
+            <div class="pkgc__meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <span class="pkgc__meta-label">DURATION</span>
+                <span class="pkgc__meta-value">60 – 75 Mins</span>
+              </div>
+            </div>
+            <div class="pkgc__meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <div>
+                <span class="pkgc__meta-label">SERVICE POINTS</span>
+                <span class="pkgc__meta-value">10 Points</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="btn pkgc__btn pkgc__btn--outline w-100">BOOK NOW</a>
+        </div>
+      </div>
+
+      <!-- STANDARD (featured) -->
+      <div class="col-lg-4 col-md-6">
+        <div class="pkgc pkgc--featured">
+          <span class="pkgc__badge">MOST POPULAR</span>
+
+          <div class="pkgc__head">
+            <div class="pkgc__head-text">
+              <h5 class="pkgc__name">STANDARD PACKAGE</h5>
+              <p class="pkgc__sub">Complete Care</p>
+              <div class="pkgc__price">৳2,499</div>
+            </div>
+            <div class="pkgc__head-img">
+              <img src="images/pkg-standard.jpg" alt="Standard" onerror="this.style.display='none'">
+            </div>
+          </div>
+
+          <p class="pkgc__desc">Our most popular package for complete bike care and performance.</p>
+
+          <ul class="pkgc__features">
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Engine Oil Change</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Chain &amp; Sprocket Service</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Brake Service</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Electrical Check</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Full Body Wash</li>
+          </ul>
+
+          <div class="pkgc__meta">
+            <div class="pkgc__meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <span class="pkgc__meta-label">DURATION</span>
+                <span class="pkgc__meta-value">90 – 120 Mins</span>
+              </div>
+            </div>
+            <div class="pkgc__meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <div>
+                <span class="pkgc__meta-label">SERVICE POINTS</span>
+                <span class="pkgc__meta-value">25 Points</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="btn pkgc__btn pkgc__btn--primary w-100">BOOK NOW</a>
+        </div>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="col-lg-4 col-md-6">
+        <div class="pkgc">
+          <div class="pkgc__head">
+            <div class="pkgc__head-text">
+              <h5 class="pkgc__name">PREMIUM PACKAGE</h5>
+              <p class="pkgc__sub">Premium Care</p>
+              <div class="pkgc__price">৳3,999</div>
+            </div>
+            <div class="pkgc__head-img">
+              <img src="images/pkg-premium.jpg" alt="Premium" onerror="this.style.display='none'">
+            </div>
+          </div>
+
+          <p class="pkgc__desc">Complete care for the best performance, safety and long lasting.</p>
+
+          <ul class="pkgc__features">
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Everything in Standard</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Full Bike Checkup (20+ Points)</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Air Filter Cleaning</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Performance Tuning</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Premium Wash &amp; Polish</li>
+          </ul>
+
+          <div class="pkgc__meta">
+            <div class="pkgc__meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <span class="pkgc__meta-label">DURATION</span>
+                <span class="pkgc__meta-value">120 – 150 Mins</span>
+              </div>
+            </div>
+            <div class="pkgc__meta-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <div>
+                <span class="pkgc__meta-label">SERVICE POINTS</span>
+                <span class="pkgc__meta-value">40 Points</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="btn pkgc__btn pkgc__btn--outline w-100">BOOK NOW</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =============================================
+     PACKAGE COMPARISON
+============================================= -->
+<section class="pkg-compare-section py-5">
+  <div class="container">
+
+    <h2 class="pkg-compare__title">PACKAGE COMPARISON</h2>
+
+    <div class="row g-4">
+
+      <!-- Comparison Table -->
+      <div class="col-lg-8">
+        <div class="compare-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th class="compare-table__feat">FEATURES</th>
+                <th>BASIC</th>
+                <th>
+                  <span>STANDARD</span>
+                  <span class="cmp-badge">MOST POPULAR</span>
+                </th>
+                <th>PREMIUM</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Engine Oil Change</td>
+                <td><span class="cmp-yes">✓</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+              </tr>
+              <tr>
+                <td>Chain Cleaning</td>
+                <td><span class="cmp-yes">✓</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+              </tr>
+              <tr>
+                <td>Brake Check / Service</td>
+                <td><span class="cmp-yes">✓</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+              </tr>
+              <tr>
+                <td>Electrical Check</td>
+                <td><span class="cmp-no">✗</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+              </tr>
+              <tr>
+                <td>Full Bike Checkup</td>
+                <td><span class="cmp-no">✗</span></td>
+                <td><span class="cmp-no">✗</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+              </tr>
+              <tr>
+                <td>Air Filter Cleaning</td>
+                <td><span class="cmp-no">✗</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+              </tr>
+              <tr>
+                <td>Performance Tuning</td>
+                <td><span class="cmp-no">✗</span></td>
+                <td><span class="cmp-no">✗</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+              </tr>
+              <tr>
+                <td>Full Body Wash</td>
+                <td><span class="cmp-yes">✓</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+              </tr>
+              <tr>
+                <td>Premium Wash &amp; Polish</td>
+                <td><span class="cmp-no">✗</span></td>
+                <td><span class="cmp-no">✗</span></td>
+                <td><span class="cmp-yes">✓</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Trust Badges -->
+      <div class="col-lg-4">
+        <div class="trust-box">
+
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <div>
+              <h6 class="trust-title">GENUINE PARTS</h6>
+              <p class="trust-sub">100% Original Parts</p>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h6 class="trust-title">EXPERT ENGINEERS</h6>
+              <p class="trust-sub">Trained &amp; Experienced</p>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            </div>
+            <div>
+              <h6 class="trust-title">AFFORDABLE PRICE</h6>
+              <p class="trust-sub">Best Price Guarantee</p>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <div>
+              <h6 class="trust-title">QUICK SERVICE</h6>
+              <p class="trust-sub">On-time Delivery</p>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h6 class="trust-title">WARRANTY</h6>
+              <p class="trust-sub">Service Warranty</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =============================================
+     HELP BANNER
+============================================= -->
+<div class="pkg-help-banner">
+  <div class="container">
+    <div class="row align-items-center g-3">
+
+      <div class="col-auto d-none d-lg-block">
+        <div class="pkg-help-icon-wrap">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        </div>
+      </div>
+
+      <div class="col-lg-5 col-md-7">
+        <h5 class="pkg-help-title">NOT SURE WHICH PACKAGE IS RIGHT FOR YOU?</h5>
+        <p class="pkg-help-sub">Our experts will help you choose the best package for your bike.</p>
+      </div>
+
+      <div class="col-lg-6 col-md-5 d-flex gap-3 flex-wrap justify-content-md-end">
+        <a href="tel:+8801234567890" class="btn pkg-help-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.24h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          TALK TO EXPERT
+        </a>
+        <a href="#" class="btn pkg-help-primary">
+          BOOK SERVICE NOW
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- =============================================
+     FOOTER
+============================================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4 pb-5">
+
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-logo d-flex align-items-center gap-2 mb-3">
+          <div class="logo-icon">
+            <svg width="34" height="34" viewBox="0 0 38 38" fill="none">
+              <path d="M19 3 L34 9 V20 C34 29 19 35 19 35 C19 35 4 29 4 20 V9 Z" fill="#111" stroke="#3ddc4b" stroke-width="1.5"/>
+              <path d="M15 20 C15 20 14 13 18 11 C18 11 17 14 19 15 L21 13 C23 15 23 18 21 20 L23 25 L21 26 L19 21 L17 26 L15 25 Z" fill="#3ddc4b"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">INSAAF AUTO</span>
+            <span class="logo-tagline">CARE · QUALITY · TRUST</span>
+          </div>
+        </div>
+        <p class="footer-tagline">We provide professional bike servicing with genuine parts and expert care.</p>
+        <div class="footer-socials d-flex gap-2 mt-3">
+          <a href="#" class="social-btn" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor"/></svg></a>
+          <a href="#" class="social-btn" aria-label="WhatsApp"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-6 col-6">
+        <h6 class="footer-heading">QUICK LINKS</h6>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6 col-6">
+        <h6 class="footer-heading">OUR SERVICES</h6>
+        <ul class="footer-links">
+          <li><a href="#">Engine Service</a></li>
+          <li><a href="#">Brake Service</a></li>
+          <li><a href="#">Chain Service</a></li>
+          <li><a href="#">Electrical Service</a></li>
+          <li><a href="#">Full Bike Checkup</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6 col-6">
+        <h6 class="footer-heading">SUPPORT</h6>
+        <ul class="footer-links">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Refund Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-6 col-6">
+        <h6 class="footer-heading">CONTACT US</h6>
+        <ul class="footer-contacts">
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.24h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.83a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+8801234567890">+880 1234-567890</a>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:info@insaafauto.com">info@insaafauto.com</a>
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>123, Middle Badda,<br>Dhaka, Bangladesh</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Insaaf Auto. All rights reserved.</p>
+      <p>Designed with ♥ for Riders</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
